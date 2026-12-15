@@ -18,15 +18,15 @@ Copy the .ptf file to `/PSP/THEME/` on your Memory Stick. On the PSP, open **Set
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="downloads/made-in-abyss-nanachi.ptf"><img src="previews/made-in-abyss-nanachi.png" width="100%" alt="Get Made in Abyss - Nanachi (.ptf)"></a><br><strong>Made in Abyss - Nanachi</strong><br><sub><strong>Image:</strong> <span><a href="https://www.reddit.com/r/MadeInAbyss/comments/1haee22/nanachi_color/">BAHIANORO (coloring)</a></span></sub><br><sub><strong>Icons:</strong> <span>&quot;Tokyo Cherry Blossoms&quot; theme on Theme<wbr>Station</span></sub></td>
-<td width="50%" valign="top"><a href="downloads/sayonara-umihara-kawase.ptf"><img src="previews/sayonara-umihara-kawase.png" width="100%" alt="Get Sayonara Umihara Kawase (.ptf)"></a><br><strong>Sayonara Umihara Kawase</strong><br><sub><strong>Icons:</strong> <span>Highschoolofthe<wbr>Dead_<wbr>Saeko<wbr>Busujima.ptf</span></sub></td>
+<td width="50%" valign="top"><a href="downloads/made-in-abyss-nanachi.ptf"><img src="previews/made-in-abyss-nanachi.png" width="100%" alt="Get Made in Abyss - Nanachi (.ptf)"></a><br><strong>Made in Abyss - Nanachi</strong><br><sub><strong>Image:</strong> <span><a href="https://www.reddit.com/r/MadeInAbyss/comments/1haee22/nanachi_color/">BAHIANORO (coloring)</a></span></sub><br><sub><strong>Icons:</strong> <span>&quot;Tokyo Cherry Blossoms&quot; theme on ThemeStation</span></sub></td>
+<td width="50%" valign="top"><a href="downloads/sayonara-umihara-kawase.ptf"><img src="previews/sayonara-umihara-kawase.png" width="100%" alt="Get Sayonara Umihara Kawase (.ptf)"></a><br><strong>Sayonara Umihara Kawase</strong><br><sub><strong>Icons:</strong> <span>Highschool&#8203;ofthe&#8203;Dead_&#8203;Saeko&#8203;Busujima.ptf</span></sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="downloads/umihara-kawase-coral-blossom.ptf"><img src="previews/umihara-kawase-coral-blossom.png" width="100%" alt="Get Umihara Kawase - Coral Blossom (.ptf)"></a><br><strong>Umihara Kawase - Coral Blossom</strong><br><sub><strong>Icons:</strong> <span>&quot;Night Sakura&quot; theme on Theme<wbr>Station</span></sub></td>
-<td width="50%" valign="top"><a href="downloads/umihara-kawase-sakura.ptf"><img src="previews/umihara-kawase-sakura.png" width="100%" alt="Get Umihara Kawase - Sakura (.ptf)"></a><br><strong>Umihara Kawase - Sakura</strong><br><sub><strong>Icons:</strong> <span>&quot;One Piece&quot; theme on Theme<wbr>Station</span></sub></td>
+<td width="50%" valign="top"><a href="downloads/umihara-kawase-coral-blossom.ptf"><img src="previews/umihara-kawase-coral-blossom.png" width="100%" alt="Get Umihara Kawase - Coral Blossom (.ptf)"></a><br><strong>Umihara Kawase - Coral Blossom</strong><br><sub><strong>Icons:</strong> <span>&quot;Night Sakura&quot; theme on ThemeStation</span></sub></td>
+<td width="50%" valign="top"><a href="downloads/umihara-kawase-sakura.ptf"><img src="previews/umihara-kawase-sakura.png" width="100%" alt="Get Umihara Kawase - Sakura (.ptf)"></a><br><strong>Umihara Kawase - Sakura</strong><br><sub><strong>Icons:</strong> <span>&quot;One Piece&quot; theme on ThemeStation</span></sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="downloads/misa.ptf"><img src="previews/misa.png" width="100%" alt="Get Misa (.ptf)"></a><br><strong>Misa</strong><br><sub><strong>Image:</strong> <span><a href="https://pt.pinterest.com/pin/842947255301252665/">Pinterest (source)</a></span></sub><br><sub><strong>Icons:</strong> <span>&quot;Are You Ready?&quot; theme on Theme<wbr>Station</span></sub></td>
+<td width="50%" valign="top"><a href="downloads/misa.ptf"><img src="previews/misa.png" width="100%" alt="Get Misa (.ptf)"></a><br><strong>Misa</strong><br><sub><strong>Image:</strong> <span><a href="https://pt.pinterest.com/pin/842947255301252665/">Pinterest (source)</a></span></sub><br><sub><strong>Icons:</strong> <span>&quot;Are You Ready?&quot; theme on ThemeStation</span></sub></td>
 <td></td>
 </tr>
 </table>
